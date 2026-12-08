@@ -1270,7 +1270,7 @@
 			Bit 3 - Alarm event sent if input goes low.\n
 			Bit 4 - Alarm event sent if input goes high.\n
 			Bit 5 - Continuous alarm.\n
-			Bit 6 - Activate Button imput mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
+			Bit 6 - Activate Button input mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
 			Bit 7 - Enable input.\n
 			</description>
 			<access>rw</access>
@@ -1333,7 +1333,7 @@
 			Bit 3 - Alarm event sent if input goes low.\n
 			Bit 4 - Alarm event sent if input goes high.\n
 			Bit 5 - Continuous alarm.\n
-			Bit 6 - Activate Button imput mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
+			Bit 6 - Activate Button input mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
 			Bit 7 - Enable input.\n
 			</description>
 			<access>rw</access>
@@ -1396,7 +1396,7 @@
 			Bit 3 - Alarm event sent if input goes low.\n
 			Bit 4 - Alarm event sent if input goes high.\n
 			Bit 5 - Continuous alarm.\n
-			Bit 6 - Activate Button imput mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
+			Bit 6 - Activate Button input mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
 			Bit 7 - Enable input.\n
 			</description>
 			<access>rw</access>
@@ -1459,7 +1459,7 @@
 			Bit 3 - Alarm event sent if input goes low.\n
 			Bit 4 - Alarm event sent if input goes high.\n
 			Bit 5 - Continuous alarm.\n
-			Bit 6 - Activate Button imput mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
+			Bit 6 - Activate Button input mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
 			Bit 7 - Enable input.\n
 			</description>
 			<access>rw</access>
@@ -1522,7 +1522,7 @@
 			Bit 3 - Alarm event sent if input goes low.\n
 			Bit 4 - Alarm event sent if input goes high.\n
 			Bit 5 - Continuous alarm.\n
-			Bit 6 - Activate Button imput mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
+			Bit 6 - Activate Button input mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
 			Bit 7 - Enable input.\n
 			</description>
 			<access>rw</access>
@@ -1585,7 +1585,7 @@
 			Bit 3 - Alarm event sent if input goes low.\n
 			Bit 4 - Alarm event sent if input goes high.\n
 			Bit 5 - Continuous alarm.\n
-			Bit 6 - Activate Button imput mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
+			Bit 6 - Activate Button input mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
 			Bit 7 - Enable input.\n
 			</description>
 			<access>rw</access>
@@ -1648,7 +1648,7 @@
 			Bit 3 - Alarm event sent if input goes low.\n
 			Bit 4 - Alarm event sent if input goes high.\n
 			Bit 5 - Continuous alarm.\n
-			Bit 6 - Activate Button imput mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
+			Bit 6 - Activate Button input mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
 			Bit 7 - Enable input.\n
 			</description>
 			<access>rw</access>
@@ -1711,7 +1711,7 @@
 			Bit 3 - Alarm event sent if input goes low.\n
 			Bit 4 - Alarm event sent if input goes high.\n
 			Bit 5 - Continuous alarm.\n
-			Bit 6 - Activate Button imput mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
+			Bit 6 - Activate Button input mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
 			Bit 7 - Enable input.\n
 			</description>
 			<access>rw</access>
@@ -1774,7 +1774,7 @@
 			Bit 3 - Alarm event sent if input goes low.\n
 			Bit 4 - Alarm event sent if input goes high.\n
 			Bit 5 - Continuous alarm.\n
-			Bit 6 - Activate Button imput mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
+			Bit 6 - Activate Button input mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
 			Bit 7 - Enable input.\n
 			</description>
 			<access>rw</access>
@@ -1837,7 +1837,7 @@
 			Bit 3 - Alarm event sent if input goes low.\n
 			Bit 4 - Alarm event sent if input goes high.\n
 			Bit 5 - Continuous alarm.\n
-			Bit 6 - Activate Button imput mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
+			Bit 6 - Activate Button input mode. Only TurnOff or TurnOn is sent when an input goes low and button input mode is activated.\n
 			Bit 7 - Enable input.\n
 			</description>
 			<access>rw</access>
@@ -1967,7 +1967,7 @@
 		<name lang="en">Debounce count</name>
       	<description lang="en">
       	This is the number of counts a button input signal should be low to
-        be regarded as actice. Each count represents 10 ms.
+        be regarded as active. Each count represents 10 ms.
       	</description>
       	<access>rw</access>
 		</reg>
@@ -1976,7 +1976,7 @@
 		<name lang="en">Short pulse duration</name>
       	<description lang="en">
       	This is the duration for the short pulse action. Each count represents 10 ms. 
-        A zero vaue gives a pulse that is the shortest possible.
+        A zero value gives a pulse that is the shortest possible.
       	</description>
       	<access>rw</access>
 		</reg>
@@ -2550,7 +2550,7 @@
 		<reg page="2" offset="3" default="0" bgcolor="0xCCCCCC" >
 			<name lang="en">Decision matrix row 0: Class filter (low eight bits) </name>
 			<description lang="en">
-			The lowest eight bits of the class filter that defines the events that should trigger the action of thsi decision matrix row.\n
+			The lowest eight bits of the class filter that defines the events that should trigger the action of this decision matrix row.\n
 			Bit 8 of the class filter is stored in bit 1 of the flag byte. 			
 			</description>
 			<access>rw</access>
@@ -3194,7 +3194,7 @@
 			</bit>
 			<bit pos="7" default="false" >
 				<name lang="en">Enable</name>
-      	   <description lang="en">Enable (1) or disable (0)the decison matrix row.</description> 
+      	   <description lang="en">Enable (1) or disable (0)the decision matrix row.</description> 
 			</bit>												
 		</reg>		
 		

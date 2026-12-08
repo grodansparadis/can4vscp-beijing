@@ -117,7 +117,7 @@
 #define INPUT_CTRL_EVENT_SELECT             0x04    // 0 = Send On/off events. 1=Send turnon/turnoff events (if activated).
 #define INPUT_CTRL_ALARM_LOW                0x08    // Alarm event sent if input goes low.  
 #define INPUT_CTRL_ALARM_HIGH               0x10    // Alarm event sent if input goes high.
-#define INPUT_CTRL_ALARM_CONTINIOUS         0x20    // Continious alarm
+#define INPUT_CTRL_ALARM_CONTINIOUS         0x20    // Continuous alarm
 #define INPUT_CTRL_DEBOUNCE                 0x40    // Activate debounce
 #define INPUT_CTRL_ENABLE                   0x80    // Enable Input.
 
@@ -130,7 +130,7 @@
 #define CHANNEL_DEFAULT_DIRECTION_LSB       0x00    // Channel 0-7
 
 // Alarm bits
-#define ALARM_STATE_PROTECTION              0x01    // One of the protection timers has ellapsed
+#define ALARM_STATE_PROTECTION              0x01    // One of the protection timers has elapsed
 #define ALARM_INPUT_HIGH                    0x02    // Input has gone low
 #define ALARM_INPUT_LOW                     0x04    // Input has gone high
 
@@ -252,17 +252,17 @@
 
 //      Page 2
 
-#define DESCION_MATRIX_PAGE                 2
-#define DESCION_MATRIX_ROWS                 8
-#define REG_DESCION_MATRIX                  0    // Start of matrix
+#define DECISION_MATRIX_PAGE                 2
+#define DECISION_MATRIX_ROWS                 8
+#define REG_DECISION_MATRIX                  0    // Start of matrix
 
 // * * * Persistent storage
 
 #define VSCP_EEPROM_BOOTLOADER_FLAG         0x00	// Reserved for bootloader
 
-#define VSCP_EEPROM_NICKNAME                0x01	// Persistant nickname id storage
-#define VSCP_EEPROM_CONTROL1                0x02	// Persistant control byte
-#define VSCP_EEPROM_CONTROL2                0x03	// Persistant control byte
+#define VSCP_EEPROM_NICKNAME                0x01	// Persistent nickname id storage
+#define VSCP_EEPROM_CONTROL1                0x02	// Persistent control byte
+#define VSCP_EEPROM_CONTROL2                0x03	// Persistent control byte
 
 //#define EEPROM_ZONE                       0x04	// Zone node belongs to
 //#define EEPROM_SUBZONE                    0x05	// Subzone node belongs to
