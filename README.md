@@ -33,6 +33,15 @@ This project is part of the <a href="http://www.vscp.org">VSCP (Very Simple Cont
 
  The firmware is developed in [MPLAB X IDE](https://www.microchip.com/mplab/mplab-x-ide) using the [XC8 compiler](https://www.microchip.com/mplab/compilers).
 
+ It builds with XC8 v4.00 and the PIC18Fxxxx_DFP (PIC18F2580) and PIC18F-K_DFP (PIC18F26K80) device pack. The [vscp-firmware](https://github.com/grodansparadis/vscp-firmware) repository must be checked out next to this one, as `../vscp-firmware`. Configurations with "reloc" in the name are release builds that start at 0x800, behind the bootloader:
+
+  * `bejing_2580_debug`
+  * `bejing_2580_relocated`
+  * `bejing_26k80_debug`
+  * `bejing_26k80_relocated`
+
+ To build from the command line, in `Bejing.X`: `make CONF=bejing_26k80_relocated build`. The hex file is put in `dist/bejing_26k80_relocated/production`.
+
   * Binary release files is available [here](https://github.com/grodansparadis/can4vscp-beijing/releases)
 
 ### MDF - Module Description File(s)
