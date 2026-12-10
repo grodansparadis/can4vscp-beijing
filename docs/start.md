@@ -9,7 +9,7 @@ AB](http://www.grodansparadis.com),
 ![Beijing](./images/beijing3.png)
 
 This documentation is for the [Beijing
-module](http://www.grodansparadis.com/beijing/beijing.html). 
+module](https://github.com/grodansparadis/can4vscp-beijing). 
 
   - [Introduction](Introduction)
   - [Getting Started](Getting%20Started)

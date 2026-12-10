@@ -2,7 +2,7 @@
 ## Most current information
 
 You can find the most current information about the Beijing module at it's repository <https://github.com/grodansparadis/can4vscp-Beijing> and in the documentation at 
-<https://grodansparadis.github.io/can4vscp-Beijing>. In the repository you can
+<https://grodansparadis.github.io/can4vscp-beijing/>. In the repository you can
 also find links to the latest firmware, drivers and schematics etc for
 its use. You can find links to where you can buy ready made modules here.
 
@@ -21,19 +21,19 @@ its use. You can find links to where you can buy ready made modules here.
 
 ## Schematics
 
-![Beijing_sch_rev_a.png](./images/Beijing_sch_rev_a.png)
+![Schematics rev B](./images/beijing_sch_rev_B.png)
 
-Schematics: Rev A (click picture to enlarge)
+Schematics: Rev B (click picture to enlarge)
 
 ## Board components
 
-![Beijing_brd_rev_a.png](./images/Beijing_brd_rev_a.png)
+![Board rev B](./images/beijing_brd_rev_B.png)
 
 ## Connectors
 
 ### Terminal block
 
-![Beijing10_pinout.png](./images/Beijing10_pinout.png)
+![Terminal block](./images/beijing15_terminal_block.png)
 
 | Pin | Description     |
 | --- | --------------- |
@@ -50,7 +50,7 @@ Schematics: Rev A (click picture to enlarge)
 | 11  | GND             |
 | 12  | \+5V            |
 
-![Beijing_components.png](./images/Beijing_components.png)
+![Components and connectors](./images/beijing11_connectors.png)
 
 ### Pull up's
 
@@ -136,7 +136,7 @@ the nickname discovery process.
 | LED      | Description  |
 | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Steady   | No error. Firmware running.    |
-| Blinking | Module is going through the [nickname discovery process](http://www.vscp.org/docs/vscpspec/doku.php?id=vscp_level_i_specifics#address_or_nickname_assignment_for_level_i_nodes). |
+| Blinking | Module is going through the [nickname discovery process](https://grodansparadis.github.io/vscp-doc-spec/#/./vscp_level_i_specifics?id=address-or-nickname-assignment). |
 
 ### CAN
 
