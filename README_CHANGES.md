@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Documentation: corrected the terminal block pin table, pull-ups and module facts in hardware.md, which were those of the Accra module
 - Documentation: replaced dead links and restored missing pictures
 
 ## v1.2.0 - 2026-12-09

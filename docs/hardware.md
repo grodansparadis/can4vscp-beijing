@@ -10,14 +10,12 @@ its use. You can find links to where you can buy ready made modules here.
 
 | Parameter                     | Value         |
 | ----------------------------- | ------------- |
-| Current hardware reversion    | A             |
-| Current firmware version      | 1.0.0         |
+| Current hardware reversion    | B             |
+| Current firmware version      | 1.2.0         |
 | Supply voltage                | \+9 - +28 VDC |
 | PCB Size                      | 42mm x 72mm   |
 | Power requirements            | 0.1W          |
 | Communication: CAN4VSCP (CAN) | 125 kbps      |
-| Max frequency channel 0/1     | 25KHz         |
-| Max frequency channel 2/3     | 10KHz         |
 
 ## Schematics
 
@@ -35,31 +33,30 @@ Schematics: Rev B (click picture to enlarge)
 
 ![Terminal block](./images/beijing15_terminal_block.png)
 
-| Pin | Description     |
-| --- | --------------- |
-| 1   | Counter 0 input |
-| 2   | GND             |
-| 3   | \+5V            |
-| 4   | Counter 1 input |
-| 5   | GND             |
-| 6   | \+5V            |
-| 7   | Counter 2 input |
-| 8   | GND             |
-| 9   | \+5V            |
-| 10  | Counter 3 input |
-| 11  | GND             |
-| 12  | \+5V            |
+The pin numbers are the ones printed on the board. In the picture pin 12 (+5V) is to the left and pin 1 (GND) to the right. The row of solder holes next to the terminal block (SV1) has the same signals, numbered in the opposite direction.
+
+| Terminal block pin | Description   | Solder hole (SV1) |
+| ------------------ | ------------- | ----------------- |
+| 1                  | GND           | 12                |
+| 2                  | I/O channel 9 | 11                |
+| 3                  | I/O channel 8 | 10                |
+| 4                  | I/O channel 7 | 9                 |
+| 5                  | I/O channel 6 | 8                 |
+| 6                  | I/O channel 5 | 7                 |
+| 7                  | I/O channel 4 | 6                 |
+| 8                  | I/O channel 3 | 5                 |
+| 9                  | I/O channel 2 | 4                 |
+| 10                 | I/O channel 1 | 3                 |
+| 11                 | I/O channel 0 | 2                 |
+| 12                 | \+5V          | 1                 |
+
+In the schematics the signals are named IO1 to IO10. IO1 is channel 0 and IO10 is channel 9.
 
 ![Components and connectors](./images/beijing11_connectors.png)
 
-### Pull up's
+### Pull-ups
 
-| pair | Description                           |
-| ---- | ------------------------------------- |
-| 1-2  | Enable 10K pullup to 5V for channel 0 |
-| 3-4  | Enable 10K pullup to 5V for channel 1 |
-| 5-6  | Enable 10K pullup to 5V for channel 2 |
-| 7-0  | Enable 10K pullup to 5V for channel 3 |
+The board has no pull-up resistors or jumpers for the I/O channels. Weak pull-ups inside the processor can be turned on for channel 0 and 1 with bit 7 of the [module control register](registers.md) (register 44). The other channels need external resistors if a pull-up is needed.
 
 ### RJ-XX pin-out
 
