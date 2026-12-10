@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Documentation: removed docs/start.md, an old start page with broken links that was not in the menu
 - Documentation: corrected the terminal block pin table, pull-ups and module facts in hardware.md, which were those of the Accra module
 - Documentation: replaced dead links and restored missing pictures
 
