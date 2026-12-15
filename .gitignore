@@ -135,3 +135,6 @@
 eagle/beijing_rev_B.b#1
 firmware/.Bejing_1.1.3.hex.swp
 kicad/beijing_rev_B-backups/
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/can4vscp-beijing.pdf
